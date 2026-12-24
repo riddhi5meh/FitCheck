@@ -1,0 +1,9 @@
+[project]
+name = "fitcheck"
+version = "0.1.0"
+description = "Resume-to-job-description matcher using Gemini structured outputs, quote verification, and Python scoring."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

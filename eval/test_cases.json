@@ -1,0 +1,173 @@
+[
+  {
+    "id": "strong_backend_python",
+    "name": "Strong Match — Python Backend Engineer",
+    "job_description": "Senior Python Backend Engineer\n\nRequired Qualifications:\n- 4+ years of production Python experience\n- Experience building REST APIs with FastAPI or Django\n- Strong proficiency with PostgreSQL and SQL query optimization\n- Hands-on experience with Docker and CI/CD pipelines\n- Experience writing automated unit and integration tests with pytest\n\nPreferred Qualifications:\n- Experience with AWS (ECS, RDS, or Lambda)\n- Familiarity with Kubernetes orchestration",
+    "resume_text": "Jordan Patel — Backend Software Engineer\n\nSummary\nBackend engineer with 5 years of experience building production Python services and high-throughput REST APIs.\n\nExperience\nSenior Software Engineer | Acme Payments (2022–Present)\n- Designed and maintained microservices and REST APIs using Python 3.11 and FastAPI serving 12M requests/day.\n- Tuned PostgreSQL schemas, composite indexes, and complex SQL queries, cutting p95 latency by 42%.\n- Containerized all services with Docker and built automated CI/CD pipelines in GitHub Actions.\n- Authored comprehensive unit and integration test suites using pytest, raising code coverage from 58% to 91%.\n- Deployed background workers on AWS Lambda and managed databases with AWS RDS.\n\nEducation\nB.S. in Computer Science, State University",
+    "expected_score_range": [75.0, 95.0],
+    "expected_requirements": [
+      {
+        "label": "4+ years production Python experience",
+        "match_keywords": ["python", "years"],
+        "category": "Experience",
+        "importance": "required",
+        "expected_status": "met",
+        "sample_quote": "5 years of experience building production Python services"
+      },
+      {
+        "label": "REST APIs with FastAPI or Django",
+        "match_keywords": ["fastapi", "django", "rest"],
+        "category": "Technical Skill",
+        "importance": "required",
+        "expected_status": "met",
+        "sample_quote": "REST APIs using Python 3.11 and FastAPI serving 12M requests/day"
+      },
+      {
+        "label": "PostgreSQL and SQL optimization",
+        "match_keywords": ["postgresql", "sql"],
+        "category": "Technical Skill",
+        "importance": "required",
+        "expected_status": "met",
+        "sample_quote": "Tuned PostgreSQL schemas, composite indexes, and complex SQL queries"
+      },
+      {
+        "label": "Docker and CI/CD pipelines",
+        "match_keywords": ["docker", "ci/cd"],
+        "category": "Tooling",
+        "importance": "required",
+        "expected_status": "met",
+        "sample_quote": "Containerized all services with Docker and built automated CI/CD pipelines in GitHub Actions."
+      },
+      {
+        "label": "Automated testing with pytest",
+        "match_keywords": ["pytest"],
+        "category": "Tooling",
+        "importance": "required",
+        "expected_status": "met",
+        "sample_quote": "Authored comprehensive unit and integration test suites using pytest"
+      },
+      {
+        "label": "AWS experience (ECS, RDS, or Lambda)",
+        "match_keywords": ["aws"],
+        "category": "Technical Skill",
+        "importance": "preferred",
+        "expected_status": "met",
+        "sample_quote": "Deployed background workers on AWS Lambda and managed databases with AWS RDS."
+      },
+      {
+        "label": "Kubernetes orchestration",
+        "match_keywords": ["kubernetes", "k8s"],
+        "category": "Tooling",
+        "importance": "preferred",
+        "expected_status": "missing",
+        "sample_quote": null
+      }
+    ]
+  },
+  {
+    "id": "partial_data_engineer",
+    "name": "Partial Match — Analyst Applying to Data Engineer",
+    "job_description": "Data Engineer\n\nRequired:\n- Proficiency in SQL for analytical querying and data modeling\n- Experience building production ETL pipelines in Apache Airflow and Spark\n- Strong Python programming skills\n- Experience with cloud data warehouses such as Snowflake or BigQuery\n\nPreferred:\n- Experience with dbt for analytics engineering\n- Experience with streaming platforms like Kafka",
+    "resume_text": "Maya Lin — Business Data Analyst\n\nExperience\nData Analyst | RetailCo (2023–Present)\n- Built daily reporting dashboards and wrote complex SQL queries on BigQuery to track sales KPIs.\n- Automated weekly CSV cleaning scripts using Python (pandas) scheduled with Windows Task Scheduler.\n- Collaborated with finance to define clean dimensional tables for revenue reporting.\n\nSkills\nSQL, BigQuery, Python, pandas, Tableau, Excel\n\nEducation\nB.A. in Economics",
+    "expected_score_range": [35.0, 65.0],
+    "expected_requirements": [
+      {
+        "label": "SQL for analytics and data modeling",
+        "match_keywords": ["sql"],
+        "category": "Technical Skill",
+        "importance": "required",
+        "expected_status": "met",
+        "sample_quote": "wrote complex SQL queries on BigQuery to track sales KPIs"
+      },
+      {
+        "label": "Production ETL pipelines with Airflow and Spark",
+        "match_keywords": ["airflow", "spark", "etl"],
+        "category": "Technical Skill",
+        "importance": "required",
+        "expected_status": "missing",
+        "sample_quote": null
+      },
+      {
+        "label": "Strong Python programming skills",
+        "match_keywords": ["python"],
+        "category": "Technical Skill",
+        "importance": "required",
+        "expected_status": "partial",
+        "sample_quote": "Automated weekly CSV cleaning scripts using Python (pandas)"
+      },
+      {
+        "label": "Cloud data warehouse (Snowflake or BigQuery)",
+        "match_keywords": ["snowflake", "bigquery", "warehouse"],
+        "category": "Tooling",
+        "importance": "required",
+        "expected_status": "met",
+        "sample_quote": "wrote complex SQL queries on BigQuery"
+      },
+      {
+        "label": "dbt experience",
+        "match_keywords": ["dbt"],
+        "category": "Tooling",
+        "importance": "preferred",
+        "expected_status": "missing",
+        "sample_quote": null
+      },
+      {
+        "label": "Streaming platforms like Kafka",
+        "match_keywords": ["kafka", "streaming"],
+        "category": "Tooling",
+        "importance": "preferred",
+        "expected_status": "missing",
+        "sample_quote": null
+      }
+    ]
+  },
+  {
+    "id": "weak_frontend_to_ml",
+    "name": "Weak Match — UI Designer Applying to ML Engineer",
+    "job_description": "Machine Learning Engineer\n\nRequired:\n- 3+ years training deep learning models in PyTorch or TensorFlow\n- Strong background in statistics, linear algebra, and NLP\n- Experience deploying ML models to production APIs\n- Proficiency in Python and SQL\n\nPreferred:\n- M.S. or Ph.D. in Computer Science or Machine Learning",
+    "resume_text": "Sam Rivera — UI/UX Designer & Frontend Developer\n\nExperience\nProduct Designer | StudioNorth (2021–Present)\n- Created responsive design systems in Figma and implemented components in React and TypeScript.\n- Conducted usability testing sessions with 40+ customers to improve onboarding conversion by 18%.\n- Basic exposure to HTML, CSS, and lightweight JavaScript animations.\n\nEducation\nB.F.A. in Graphic Design",
+    "expected_score_range": [0.0, 15.0],
+    "expected_requirements": [
+      {
+        "label": "Deep learning in PyTorch or TensorFlow",
+        "match_keywords": ["pytorch", "tensorflow", "deep learning"],
+        "category": "Technical Skill",
+        "importance": "required",
+        "expected_status": "missing",
+        "sample_quote": null
+      },
+      {
+        "label": "Statistics, linear algebra, and NLP",
+        "match_keywords": ["statistics", "linear algebra", "nlp"],
+        "category": "Domain",
+        "importance": "required",
+        "expected_status": "missing",
+        "sample_quote": null
+      },
+      {
+        "label": "Deploying ML models to production APIs",
+        "match_keywords": ["deploy", "ml models", "production"],
+        "category": "Experience",
+        "importance": "required",
+        "expected_status": "missing",
+        "sample_quote": null
+      },
+      {
+        "label": "Proficiency in Python and SQL",
+        "match_keywords": ["python", "sql"],
+        "category": "Technical Skill",
+        "importance": "required",
+        "expected_status": "missing",
+        "sample_quote": null
+      },
+      {
+        "label": "M.S. or Ph.D. in CS or ML",
+        "match_keywords": ["m.s.", "ph.d.", "master", "machine learning"],
+        "category": "Education",
+        "importance": "preferred",
+        "expected_status": "missing",
+        "sample_quote": null
+      }
+    ]
+  }
+]
